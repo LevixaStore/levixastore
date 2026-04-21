@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Levixa Store</title>
+
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">Levixa</div>
+
+  <nav class="nav-links">
+    <a onclick="filterProducts('all')">All</a>
+    <a onclick="filterProducts('Earrings')">Earrings</a>
+    <a onclick="filterProducts('Rings')">Rings</a>
+    <a onclick="filterProducts('Bangles')">Bangles</a>
+    <a onclick="filterProducts('Necklace')">Necklace</a>
+    <a onclick="filterProducts('NoseRing')">Nose Ring</a>
+  </nav>
+
+  <div class="login-icon" onclick="openLogin()">🔐</div>
+</header>
+
+<section class="hero">
+  <h1>Luxury Jewellery Collection</h1>
+  <p>Trendy Finds for You ✨</p>
+</section>
+
+<section class="products" id="products"></section>
+
+<!-- LOGIN MODAL -->
+<div id="loginModal" class="modal">
+  <div class="modal-box glass">
+
+    <span class="close-icon" onclick="closeLogin()">✖</span>
+
+    <h2>Admin Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="adminPanel" class="admin-panel glass">
+  <h2>Admin Panel</h2>
+
+  <input type="text" id="pname" placeholder="Product Name">
+  <input type="text" id="pdesc" placeholder="Description">
+  <input type="number" id="pprice" placeholder="Price">
+
+  <select id="pcategory">
+    <option>Earrings</option>
+    <option>Rings</option>
+    <option>Bangles</option>
+    <option>Necklace</option>
+    <option>NoseRing</option>
+  </select>
+
+  <input type="file" id="pimage">
+  <button onclick="addProduct()">Add Product</button>
+
+  <button onclick="logout()" class="logout-btn">Logout</button>
+
+  <div id="adminProducts"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

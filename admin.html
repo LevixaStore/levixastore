@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Levixa Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box glass" id="loginBox">
+  <h2>Admin Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="adminPanel" class="glass admin-panel" style="display:none;">
+  <h2>Levixa Admin Panel</h2>
+
+  <input type="text" id="pname" placeholder="Product Name">
+  <input type="text" id="pdesc" placeholder="Description">
+  <input type="number" id="pprice" placeholder="Price">
+
+  <select id="pcategory">
+    <option>Earrings</option>
+    <option>Rings</option>
+    <option>Bangles</option>
+    <option>Necklace</option>
+    <option>NoseRing</option>
+  </select>
+
+  <input type="file" id="pimage">
+  <button onclick="addProduct()">Add Product</button>
+
+  <button onclick="logout()" style="margin-top:15px;background:black;color:white;">
+    Logout
+  </button>
+
+  <div id="adminProducts"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
